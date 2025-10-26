@@ -1,0 +1,5 @@
+2025-10-26 19:27:54.190 [main] INFO  org.example.Main - 應用程式啟動完成，執行中...
+2025-10-26 19:27:54.193 [main] ERROR org.example.Main - 發生數學錯誤
+java.lang.ArithmeticException: / by zero
+	at org.example.Main.runLogic(Main.java:22) [classes/:?]
+	at org.example.Main.main(Main.java:13) [classes/:?]
